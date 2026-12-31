@@ -29,3 +29,5 @@
 "space/string-wound-round-a-pipe" = "no curve of least length on a surface: the string is drawn from above, and unrolled as a straight line"
 "space/pipe-turned-until-it-touches" = "a spline is a cubic: each middle, a quadratic, is raised to one"
 "assembly/differential" = "it rolls circles, but not on an axis that is itself turning: the half axles' angles are written out from the spider's"
+"space/ball-off-equator-in-a-revolved-channel" = "the revolved wall is a trace of the meridian spline rotated about its axis"
+"space/curved-trim-loop-on-a-revolved-wall" = "the revolved wall is traced and the loop is represented by its curve poles"

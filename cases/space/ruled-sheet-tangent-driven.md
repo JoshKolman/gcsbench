@@ -61,9 +61,10 @@ weighing $\sqrt{2}/2$.
 A ruled sheet stands on the wall. Its foot edge is the arc from $A$ to $B$ on the wall at
 $z = 11.875$, the two angles 0.4 radians apart, chord $2 \cdot 33.1875 \sin 0.2$. The sheet
 leaves the wall tangent to it: the rulings $AA_2$ and $BB_2$, each 10 long, lie in the
-wall's tangent planes at $A$ and $B$, perpendicular to the wall normals there, and rise to
-$z = 21.74940631916705$, so each ruling runs along the generatrix direction, slope 0.16,
-not straight up and not straight out. The free edge $A_2B_2$ keeps its chord.
+wall's tangent planes at $A$ and $B$, perpendicular to the wall normals there. Each ruling
+also lies in the meridian plane through its foot and the axis. It points upward, following
+the generatrix tangent with slope 0.16 to $z = 21.74940631916705$. The free edge $A_2B_2$
+keeps its chord.
 
 The sheet is driven once round the wall. What is given each frame is $(m_x, m_y)$, twice
 the midpoint of $AB$ seen from above, turning on a circle of radius
